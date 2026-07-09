@@ -1,0 +1,17 @@
+pandas
+langchain_openai
+dotenv
+langchain_groq
+streamlit
+langchain_community
+langchain_ollama
+plotly
+langgraph
+IPython
+mysql-connector-python
+pymysql
+pypdf
+chromadb
+sentence-transformers
+langchain_chroma
+torch

@@ -1,0 +1,16 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+.idea/
+*.log
+*.sql
+*.xlsx
+*.pdf
+OEE_Dataset_v1.1.xlsx
+production_line_equpiments.sql
+production_line_machine_downtime.sql
+production_line_product_rejection.sql
+kb.pdf
